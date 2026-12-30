@@ -1,0 +1,47 @@
+
+{
+  "version": 1,
+  "updatedAt": "2026-12-31",
+  "tools": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "category": "Chatbot",
+      "pricing": "Freemium",
+      "description": "AI assistant for writing, learning, coding and research.",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini",
+      "category": "Chatbot",
+      "pricing": "Freemium",
+      "description": "Google AI assistant for everyday tasks and research.",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "Chatbot",
+      "pricing": "Freemium",
+      "description": "AI assistant for writing, reasoning and coding.",
+      "url": "https://claude.ai"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "category": "Design",
+      "pricing": "Freemium",
+      "description": "Create designs, presentations and visual content.",
+      "url": "https://www.canva.com"
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "Music",
+      "pricing": "Freemium",
+      "description": "Create music and songs using AI.",
+      "url": "https://suno.com"
+    }
+  ]
+}
