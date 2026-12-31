@@ -1,0 +1,141 @@
+
+name: AI World Hub Auto Update
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 2 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-database:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Discover and merge AI tools
+        run: |
+          python3 - <<'PY'
+          import json
+          import urllib.request
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          source_url = "https://docs.aliammari.dev/api/tools.json"
+          database_file = Path("tools.json")
+
+          request = urllib.request.Request(
+              source_url,
+              headers={"User-Agent": "AI-World-Hub/1.0"}
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              source = json.load(response)
+
+          current = json.loads(database_file.read_text())
+          tools = current.get("tools", [])
+
+          category_map = {
+              "ai-agents": "Automation",
+              "productivity": "Automation",
+              "creativity-design": "Image",
+              "communication-writing": "Business",
+              "data-science-analytics": "Education",
+              "natural-language-processing": "Chatbot",
+              "computer-vision": "Image",
+              "audio-music": "Music",
+              "video-media": "Video",
+              "code-generation-development": "Coding",
+              "ai-search-and-research": "Chatbot",
+              "large-language-models": "Chatbot",
+              "research-education": "Education",
+              "business-marketing": "Business",
+              "gaming-entertainment": "Video",
+              "no-code-low-code-ai": "Coding",
+              "ai-safety-and-ethics": "Education",
+              "miscellaneous": "Other"
+          }
+
+          seen = set()
+
+          for tool in tools:
+              url = tool.get("url", "").strip().lower().rstrip("/")
+              if url:
+                  seen.add(url)
+
+          added = 0
+
+          for tool in source.get("tools", []):
+              if tool.get("status") != "listed":
+                  continue
+
+              name = str(tool.get("name") or "").strip()
+              url = str(tool.get("url") or "").strip()
+              description = str(tool.get("description") or "").strip()
+
+              if not name or not description:
+                  continue
+
+              if not url.startswith("https://"):
+                  continue
+
+              normalized_url = url.lower().rstrip("/")
+
+              if normalized_url in seen:
+                  continue
+
+              pricing = str(tool.get("pricing") or "").lower()
+
+              if pricing == "free":
+                  pricing_label = "Free"
+              elif pricing == "paid":
+                  pricing_label = "Paid"
+              else:
+                  pricing_label = "Unknown"
+
+              category = category_map.get(
+                  str(tool.get("category") or "").lower(),
+                  "Other"
+              )
+
+              tools.append({
+                  "id": str(tool.get("id") or name.lower().replace(" ", "-")),
+                  "name": name,
+                  "category": category,
+                  "pricing": pricing_label,
+                  "description": description,
+                  "url": url
+              })
+
+              seen.add(normalized_url)
+              added += 1
+
+          if added:
+              current["version"] = int(current.get("version", 1)) + 1
+              current["updatedAt"] = datetime.now(
+                  timezone.utc
+              ).strftime("%Y-%m-%d")
+
+              current["tools"] = tools
+
+              database_file.write_text(
+                  json.dumps(current, ensure_ascii=False, indent=2) + "\n"
+              )
+
+          print("New tools added:", added)
+          print("Total tools:", len(tools))
+          PY
+
+      - name: Save database updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools.json
+          git diff --cached --quiet || (
+            git commit -m "Automated AI tools database update"
+            git push
+          )
