@@ -1,6 +1,5 @@
-
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-31",
   "tools": [
     {
@@ -162,6 +161,4014 @@
       "pricing": "Freemium",
       "description": "Workflow automation.",
       "url": "https://zapier.com"
+    },
+    {
+      "id": "openai-agents-sdk",
+      "name": "OpenAI Agents SDK",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Lightweight framework for multi-agent workflows with handoffs and guardrails.",
+      "url": "https://openai.github.io/openai-agents-python/"
+    },
+    {
+      "id": "model-context-protocol",
+      "name": "Model Context Protocol",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Open standard for connecting AI agents to tools and data sources.",
+      "url": "https://modelcontextprotocol.io/"
+    },
+    {
+      "id": "claude-agent-sdk",
+      "name": "Claude Agent SDK",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Build agents on the same harness as Claude Code with tool use and MCP.",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview"
+    },
+    {
+      "id": "google-agent-development-kit",
+      "name": "Google Agent Development Kit",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Open-source toolkit for building and deploying multi-agent systems.",
+      "url": "https://adk.dev/"
+    },
+    {
+      "id": "pydantic-ai",
+      "name": "Pydantic AI",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Type-safe Python agent framework with structured outputs and validation.",
+      "url": "https://pydantic.dev/docs/ai/overview/"
+    },
+    {
+      "id": "smolagents",
+      "name": "Smolagents",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Hugging Face's minimal library for code-writing agents.",
+      "url": "https://github.com/huggingface/smolagents"
+    },
+    {
+      "id": "manus",
+      "name": "Manus",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "General autonomous agent that executes multi-step real-world tasks.",
+      "url": "https://manus.im/"
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Open-source autonomous software-engineering agent (formerly OpenDevin).",
+      "url": "https://github.com/All-Hands-AI/OpenHands"
+    },
+    {
+      "id": "agentscope",
+      "name": "AgentScope",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Multi-agent platform with distributed orchestration and visual debugging.",
+      "url": "https://github.com/modelscope/agentscope"
+    },
+    {
+      "id": "letta",
+      "name": "Letta",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Framework for stateful agents with long-term memory (formerly MemGPT).",
+      "url": "https://www.letta.com/"
+    },
+    {
+      "id": "browser-use",
+      "name": "Browser Use",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Library that lets agents control a real browser to complete web tasks.",
+      "url": "https://github.com/browser-use/browser-use"
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI calendar scheduling with task automation.",
+      "url": "https://www.usemotion.com/"
+    },
+    {
+      "id": "zoom-ai-companion",
+      "name": "Zoom AI Companion",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Agentic AI for meeting prep, notes, and calendar optimization.",
+      "url": "https://www.zoom.com/en/products/ai-assistant/"
+    },
+    {
+      "id": "reclaim-ai",
+      "name": "Reclaim.ai",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Intelligent calendar protection with Travel Timezone feature.",
+      "url": "https://reclaim.ai/"
+    },
+    {
+      "id": "clockwise",
+      "name": "Clockwise",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI-powered calendar optimization for teams with flexible holds.",
+      "url": "https://www.clockwise.com/"
+    },
+    {
+      "id": "fathom",
+      "name": "Fathom",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Free AI meeting recording and transcription with highlights.",
+      "url": "https://fathom.video/"
+    },
+    {
+      "id": "clockify",
+      "name": "Clockify",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Project time tracking with team analytics.",
+      "url": "https://clockify.me"
+    },
+    {
+      "id": "rescuetime",
+      "name": "RescueTime",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Automatic time tracking with AI insights and focus modes.",
+      "url": "https://www.rescuetime.com/"
+    },
+    {
+      "id": "focus-will",
+      "name": "Focus@Will",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Focus music service with personalized playlists.",
+      "url": "https://www.focusatwill.com/"
+    },
+    {
+      "id": "trevor-ai",
+      "name": "Trevor AI",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI task scheduling and daily planning.",
+      "url": "https://trevor.app/"
+    },
+    {
+      "id": "timely",
+      "name": "Timely",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Automatic time tracking and project tagging.",
+      "url": "https://timelyapp.com/"
+    },
+    {
+      "id": "sunsama",
+      "name": "Sunsama",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Daily planner with time-blocking and calendar integrations.",
+      "url": "https://sunsama.com/"
+    },
+    {
+      "id": "morgen",
+      "name": "Morgen",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Calendar app with scheduling and task integration.",
+      "url": "https://morgen.so/"
+    },
+    {
+      "id": "amie",
+      "name": "Amie",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Beautiful calendar app with AI scheduling.",
+      "url": "https://amie.so/"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Workspace with AI features.",
+      "url": "https://www.notion.so"
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Natural language task scheduling with AI.",
+      "url": "https://todoist.com/"
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Project management with AI-powered insights.",
+      "url": "https://asana.com"
+    },
+    {
+      "id": "clickup",
+      "name": "ClickUp",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Productivity platform with AI automation.",
+      "url": "https://clickup.com/"
+    },
+    {
+      "id": "monday-com",
+      "name": "Monday.com",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Work OS with AI workflow automation.",
+      "url": "https://monday.com/"
+    },
+    {
+      "id": "taskade",
+      "name": "Taskade",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI workspace for managing projects, running agents and automating workflows.",
+      "url": "https://www.taskade.com/"
+    },
+    {
+      "id": "kuse",
+      "name": "Kuse",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI task manager that extracts tasks from documents and knowledge.",
+      "url": "https://kuse.ai/"
+    },
+    {
+      "id": "mem",
+      "name": "Mem",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI-native note-taking and knowledge management.",
+      "url": "https://mem.ai/"
+    },
+    {
+      "id": "personal-ai",
+      "name": "Personal AI",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI chatbot for personal knowledge management.",
+      "url": "https://personal.ai/"
+    },
+    {
+      "id": "superhuman",
+      "name": "Superhuman",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI-powered email with voice features and smart shortcuts.",
+      "url": "https://superhuman.com/"
+    },
+    {
+      "id": "shortwave",
+      "name": "Shortwave",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI email assistant with smart search.",
+      "url": "https://www.shortwave.com/"
+    },
+    {
+      "id": "boomerang",
+      "name": "Boomerang",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Email scheduling with AI writing assistant.",
+      "url": "https://www.boomeranggmail.com/"
+    },
+    {
+      "id": "sanebox",
+      "name": "SaneBox",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI email filtering and prioritization.",
+      "url": "https://www.sanebox.com"
+    },
+    {
+      "id": "spike",
+      "name": "Spike",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Conversational email with AI features.",
+      "url": "https://www.spikenow.com/"
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI image generator with draft mode and personalization.",
+      "url": "https://www.midjourney.com/"
+    },
+    {
+      "id": "dall-e",
+      "name": "DALL-E",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "OpenAI's image generator integrated in ChatGPT.",
+      "url": "https://openai.com/dall-e-3"
+    },
+    {
+      "id": "flux",
+      "name": "FLUX",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Image models with multi-reference, 4MP resolution, pose control, and context-aware editing.",
+      "url": "https://blackforestlabs.ai/"
+    },
+    {
+      "id": "recraft",
+      "name": "Recraft",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Design-focused generator with vector export, icons, and logos.",
+      "url": "https://recraft.ai/"
+    },
+    {
+      "id": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source image generation model with enhanced quality.",
+      "url": "https://stability.ai/stablediffusion"
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Node-based UI for Stable Diffusion with workflows.",
+      "url": "https://github.com/comfyanonymous/ComfyUI"
+    },
+    {
+      "id": "reve",
+      "name": "Reve",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI art with prompt adherence and multi-image editing.",
+      "url": "https://reve.ai/"
+    },
+    {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Adobe's generative AI suite integrated in Creative Cloud.",
+      "url": "https://firefly.adobe.com/"
+    },
+    {
+      "id": "dreamstudio",
+      "name": "DreamStudio",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Stability AI's image generation interface.",
+      "url": "https://dreamstudio.ai/"
+    },
+    {
+      "id": "nightcafe",
+      "name": "NightCafe",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI art generator with multiple algorithms.",
+      "url": "https://nightcafe.studio/"
+    },
+    {
+      "id": "artbreeder",
+      "name": "Artbreeder",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Collaborative AI art creation.",
+      "url": "https://www.artbreeder.com/"
+    },
+    {
+      "id": "freepik-ai",
+      "name": "Freepik AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI image generator combining multiple models.",
+      "url": "https://www.freepik.com/ai"
+    },
+    {
+      "id": "playground-ai",
+      "name": "Playground AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Free AI image generator with mixed image editing.",
+      "url": "https://playground.com/"
+    },
+    {
+      "id": "fotor-ai",
+      "name": "Fotor AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI image generator with editing suite.",
+      "url": "https://www.fotor.com/ai-image-generator/"
+    },
+    {
+      "id": "krea-ai",
+      "name": "Krea AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Real-time AI image generation with live canvas editing.",
+      "url": "https://www.krea.ai/"
+    },
+    {
+      "id": "google-imagen",
+      "name": "Google Imagen",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Google's photorealistic image model.",
+      "url": "https://deepmind.google/technologies/imagen/"
+    },
+    {
+      "id": "jasper-art",
+      "name": "Jasper Art",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI art generation for marketers.",
+      "url": "https://www.jasper.ai/art"
+    },
+    {
+      "id": "bluewillow",
+      "name": "BlueWillow",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Free AI image generator.",
+      "url": "https://www.bluewillow.ai/"
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Artistic photo filters.",
+      "url": "https://prisma-ai.com/"
+    },
+    {
+      "id": "figma-ai",
+      "name": "Figma AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Design platform with AI features and auto layout.",
+      "url": "https://www.figma.com/"
+    },
+    {
+      "id": "framer",
+      "name": "Framer",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Web design with AI site generation and responsive layouts.",
+      "url": "https://www.framer.com/"
+    },
+    {
+      "id": "uizard",
+      "name": "Uizard",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered design tool with wireframe-to-UI conversion.",
+      "url": "https://uizard.io/"
+    },
+    {
+      "id": "simplified-ai",
+      "name": "Simplified AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "All-in-one AI platform for design, video, and content.",
+      "url": "https://simplified.com/"
+    },
+    {
+      "id": "kittl",
+      "name": "Kittl",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI design with vectorization, templates, and print-ready exports.",
+      "url": "https://www.kittl.com/"
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source design platform with AI features and collaboration.",
+      "url": "https://penpot.app/"
+    },
+    {
+      "id": "spline",
+      "name": "Spline",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "3D design with AI generation and web export.",
+      "url": "https://spline.design/"
+    },
+    {
+      "id": "mockup-photos",
+      "name": "Mockup Photos",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-generated mockups with templates.",
+      "url": "https://mockup.photos/"
+    },
+    {
+      "id": "logoai",
+      "name": "LogoAI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI logo generator with brand kit creation.",
+      "url": "https://www.logoai.com/"
+    },
+    {
+      "id": "brandmark",
+      "name": "Brandmark",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI brand identity generator with color palettes.",
+      "url": "https://brandmark.io/"
+    },
+    {
+      "id": "looka",
+      "name": "Looka",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI logo maker with full brand kit.",
+      "url": "https://looka.com/"
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Grammar and style checker with GrammarlyGO AI and tone detection.",
+      "url": "https://www.grammarly.com/"
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Content generation tool for marketing teams.",
+      "url": "https://www.jasper.ai/"
+    },
+    {
+      "id": "copy-ai",
+      "name": "Copy.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Copywriting assistant with workflows.",
+      "url": "https://www.copy.ai/"
+    },
+    {
+      "id": "writesonic",
+      "name": "Writesonic",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing tool with SEO optimization and Chatsonic AI assistant.",
+      "url": "https://writesonic.com/"
+    },
+    {
+      "id": "rytr",
+      "name": "Rytr",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing assistant for 40+ use cases in 30+ languages.",
+      "url": "https://rytr.me/"
+    },
+    {
+      "id": "koala-writer",
+      "name": "Koala Writer",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI article writer with SEO optimization and real-time data.",
+      "url": "https://koala.sh/"
+    },
+    {
+      "id": "quillbot",
+      "name": "QuillBot",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI paraphrasing, grammar, and plagiarism checker with Co-Writer.",
+      "url": "https://quillbot.com/"
+    },
+    {
+      "id": "prowritingaid",
+      "name": "ProWritingAid",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Writing editor with AI analysis and style suggestions.",
+      "url": "https://prowritingaid.com/"
+    },
+    {
+      "id": "wordtune",
+      "name": "Wordtune",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing companion with rewriting, summarization, and tone adjustment.",
+      "url": "https://www.wordtune.com/"
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing platform for teams with brand consistency and Palmyra LLMs.",
+      "url": "https://writer.com/"
+    },
+    {
+      "id": "anyword",
+      "name": "Anyword",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI copywriting with performance prediction and brand voice.",
+      "url": "https://anyword.com/"
+    },
+    {
+      "id": "hypotenuse-ai",
+      "name": "Hypotenuse AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI content generator for e-commerce with product descriptions.",
+      "url": "https://hypotenuse.ai/"
+    },
+    {
+      "id": "type-ai",
+      "name": "Type.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing with customizable LLM models and document editor.",
+      "url": "https://type.ai/"
+    },
+    {
+      "id": "hyperwrite",
+      "name": "Hyperwrite",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Personal AI writing assistant with AutoWrite and TypeAhead.",
+      "url": "https://hyperwriteai.com/"
+    },
+    {
+      "id": "frase",
+      "name": "Frase",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI SEO content creation and optimization with SERP analysis.",
+      "url": "https://www.frase.io/"
+    },
+    {
+      "id": "surfer-seo",
+      "name": "Surfer SEO",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered content optimization with NLP analysis.",
+      "url": "https://surferseo.com/"
+    },
+    {
+      "id": "notion-ai",
+      "name": "Notion AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing, Q&A, and agentic workflows with AI integration.",
+      "url": "https://www.notion.so/product/ai"
+    },
+    {
+      "id": "readme-skills",
+      "name": "README Skills",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Evidence-first Agent Skill for auditing and writing repository-matched, multilingual READMEs.",
+      "url": "https://github.com/Shiaoming123/readme-skills"
+    },
+    {
+      "id": "google-workspace-studio",
+      "name": "Google Workspace Studio",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "No-code AI agent builder for enterprise automation.",
+      "url": "https://workspace.google.com/studio"
+    },
+    {
+      "id": "lex",
+      "name": "Lex",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered word processor for writers.",
+      "url": "https://lex.page/"
+    },
+    {
+      "id": "sudowrite",
+      "name": "Sudowrite",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI writing partner for creative fiction.",
+      "url": "https://www.sudowrite.com/"
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI presentation and document generator.",
+      "url": "https://gamma.app/"
+    },
+    {
+      "id": "beautiful-ai",
+      "name": "Beautiful.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered presentation design.",
+      "url": "https://www.beautiful.ai/"
+    },
+    {
+      "id": "hemingway-editor",
+      "name": "Hemingway Editor",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Readability-focused writing tool.",
+      "url": "https://hemingwayapp.com/"
+    },
+    {
+      "id": "socialbu",
+      "name": "SocialBu",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered social media management for scheduling, publishing, and automating across X, Instagram, LinkedIn, Facebook, TikTok, and more.",
+      "url": "https://socialbu.com/"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Neural translation.",
+      "url": "https://www.deepl.com/translator"
+    },
+    {
+      "id": "imagineyourbook",
+      "name": "ImagineYourBook",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Web app that plans and drafts full manuscripts chapter by chapter, with series story bibles and Word/EPUB/Markdown export.",
+      "url": "https://www.imagineyourbook.com/"
+    },
+    {
+      "id": "google-translate",
+      "name": "Google Translate",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Free multilingual translation.",
+      "url": "https://translate.google.com/"
+    },
+    {
+      "id": "microsoft-translator",
+      "name": "Microsoft Translator",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Real-time translation.",
+      "url": "https://www.microsoft.com/en-us/translator/"
+    },
+    {
+      "id": "linguee",
+      "name": "Linguee",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Dictionary with translation examples.",
+      "url": "https://www.linguee.com/"
+    },
+    {
+      "id": "reverso",
+      "name": "Reverso",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Translation with context examples.",
+      "url": "https://www.reverso.net/"
+    },
+    {
+      "id": "datarobot",
+      "name": "DataRobot",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Machine learning platform with automated model development and deployment.",
+      "url": "https://www.datarobot.com/"
+    },
+    {
+      "id": "h2o-ai",
+      "name": "H2O.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source ML and AI platform with h2oGPT and Document AI.",
+      "url": "https://www.h2o.ai/"
+    },
+    {
+      "id": "automl-by-google-cloud",
+      "name": "AutoML by Google Cloud",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Machine learning automation suite within Google Cloud.",
+      "url": "https://cloud.google.com/automl/"
+    },
+    {
+      "id": "amazon-sagemaker",
+      "name": "Amazon SageMaker",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AWS ML platform with Canvas no-code ML and HyperPod.",
+      "url": "https://aws.amazon.com/sagemaker/"
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Unified analytics platform with LakehouseIQ and Mosaic AI.",
+      "url": "https://databricks.com/"
+    },
+    {
+      "id": "dataiku",
+      "name": "Dataiku",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Data science platform with AI agents and LLM Mesh.",
+      "url": "https://www.dataiku.com/"
+    },
+    {
+      "id": "auto-sklearn",
+      "name": "Auto-Sklearn",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source AutoML with ensemble learning.",
+      "url": "https://automl.github.io/auto-sklearn/"
+    },
+    {
+      "id": "tableau",
+      "name": "Tableau",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Data visualization with Einstein AI and Tableau Pulse for insights.",
+      "url": "https://www.tableau.com/"
+    },
+    {
+      "id": "microsoft-power-bi",
+      "name": "Microsoft Power BI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Business analytics with Copilot AI, natural language Q&A.",
+      "url": "https://powerbi.microsoft.com/"
+    },
+    {
+      "id": "thoughtspot",
+      "name": "ThoughtSpot",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Search-driven analytics with ThoughtSpot Sage AI assistant.",
+      "url": "https://www.thoughtspot.com/"
+    },
+    {
+      "id": "looker-studio",
+      "name": "Looker Studio",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Google's data visualization with Gemini AI integration.",
+      "url": "https://lookerstudio.google.com/"
+    },
+    {
+      "id": "powerdrill-bloom",
+      "name": "Powerdrill Bloom",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered data analysis and visualization with natural language queries.",
+      "url": "https://powerdrill.ai/"
+    },
+    {
+      "id": "plotly",
+      "name": "Plotly",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Interactive data visualization with Dash AI for Python apps.",
+      "url": "https://plotly.com/"
+    },
+    {
+      "id": "observable",
+      "name": "Observable",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Collaborative data visualization with AI-assisted coding.",
+      "url": "https://observablehq.com/"
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Monitoring and observability with AI-powered alerting.",
+      "url": "https://grafana.com/"
+    },
+    {
+      "id": "hex",
+      "name": "Hex",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Collaborative data workspace with AI for SQL and Python.",
+      "url": "https://hex.tech/"
+    },
+    {
+      "id": "sisense",
+      "name": "Sisense",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-driven analytics with Sisense Fusion for embedded BI.",
+      "url": "https://www.sisense.com/"
+    },
+    {
+      "id": "domo",
+      "name": "Domo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "End-to-end AI platform with Domo.AI and magic ETL.",
+      "url": "https://www.domo.com/"
+    },
+    {
+      "id": "qlik-predict",
+      "name": "Qlik Predict",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "No-code predictive analytics with AutoML for business users.",
+      "url": "https://www.qlik.com/"
+    },
+    {
+      "id": "mode",
+      "name": "Mode",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Collaborative analytics with SQL, Python, and R.",
+      "url": "https://mode.com/"
+    },
+    {
+      "id": "deepnote",
+      "name": "Deepnote",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Collaborative data science notebooks with AI assistance.",
+      "url": "https://deepnote.com/"
+    },
+    {
+      "id": "jupyter-notebook",
+      "name": "Jupyter Notebook",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Interactive computing environment.",
+      "url": "https://jupyter.org/"
+    },
+    {
+      "id": "google-colab",
+      "name": "Google Colab",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Free cloud-based notebooks.",
+      "url": "https://colab.research.google.com/"
+    },
+    {
+      "id": "kaggle",
+      "name": "Kaggle",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Data science competition platform.",
+      "url": "https://www.kaggle.com/"
+    },
+    {
+      "id": "transformers-by-hugging-face",
+      "name": "Transformers by Hugging Face",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "NLP with pretrained models.",
+      "url": "https://huggingface.co/transformers/"
+    },
+    {
+      "id": "spacy",
+      "name": "spaCy",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "NLP library.",
+      "url": "https://spacy.io/"
+    },
+    {
+      "id": "nltk",
+      "name": "NLTK",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Natural Language Toolkit for education and research.",
+      "url": "https://www.nltk.org/"
+    },
+    {
+      "id": "kairntech",
+      "name": "Kairntech",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Enterprise-grade NLP with on-premise deployment.",
+      "url": "https://kairntech.com/"
+    },
+    {
+      "id": "textblob",
+      "name": "TextBlob",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Simple NLP library for beginners.",
+      "url": "https://textblob.readthedocs.io/"
+    },
+    {
+      "id": "gensim",
+      "name": "Gensim",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "High-speed topic modeling and document similarity.",
+      "url": "https://radimrehurek.com/gensim/"
+    },
+    {
+      "id": "opennlp",
+      "name": "OpenNLP",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Apache's NLP toolkit.",
+      "url": "https://opennlp.apache.org/"
+    },
+    {
+      "id": "stanford-corenlp",
+      "name": "Stanford CoreNLP",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "NLP tools from Stanford.",
+      "url": "https://stanfordnlp.github.io/CoreNLP/"
+    },
+    {
+      "id": "google-cloud-natural-language",
+      "name": "Google Cloud Natural Language",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "NLP API by Google.",
+      "url": "https://cloud.google.com/natural-language/"
+    },
+    {
+      "id": "amazon-comprehend",
+      "name": "Amazon Comprehend",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AWS NLP service.",
+      "url": "https://aws.amazon.com/comprehend/"
+    },
+    {
+      "id": "ibm-watson-natural-language-understanding",
+      "name": "IBM Watson Natural Language Understanding",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "IBM's NLP service.",
+      "url": "https://www.ibm.com/cloud/watson-natural-language-understanding"
+    },
+    {
+      "id": "roboflow",
+      "name": "Roboflow",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Computer vision platform.",
+      "url": "https://roboflow.com/"
+    },
+    {
+      "id": "google-cloud-vision",
+      "name": "Google Cloud Vision",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Image analysis API.",
+      "url": "https://cloud.google.com/vision/"
+    },
+    {
+      "id": "amazon-rekognition",
+      "name": "Amazon Rekognition",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "AWS image analysis with face, text, and scene detection.",
+      "url": "https://aws.amazon.com/rekognition/"
+    },
+    {
+      "id": "averroes-ai",
+      "name": "Averroes.ai",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Production-ready visual inspection for manufacturing and quality control.",
+      "url": "https://averroes.ai/"
+    },
+    {
+      "id": "nanonets",
+      "name": "Nanonets",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Document AI with OCR, invoice processing, and automation.",
+      "url": "https://nanonets.com/"
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Open-source computer vision library.",
+      "url": "https://opencv.org/"
+    },
+    {
+      "id": "landing-ai",
+      "name": "Landing AI",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Andrew Ng's computer vision platform for manufacturing.",
+      "url": "https://landing.ai/"
+    },
+    {
+      "id": "scanread-ai",
+      "name": "ScanRead.ai",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Free OCR for images, PDFs, screenshots, and handwriting in 100+ languages with PP-OCRv5.",
+      "url": "https://scanread.ai"
+    },
+    {
+      "id": "yolo",
+      "name": "Ultralytics YOLO",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Real-time object detection, segmentation, and classification framework.",
+      "url": "https://github.com/ultralytics/ultralytics"
+    },
+    {
+      "id": "yolo-2",
+      "name": "Darknet YOLO",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Original open-source Darknet neural network framework for real-time object detection.",
+      "url": "https://pjreddie.com/darknet/yolo/"
+    },
+    {
+      "id": "detectron2",
+      "name": "Detectron2",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Facebook's detection framework.",
+      "url": "https://github.com/facebookresearch/detectron2"
+    },
+    {
+      "id": "mediapipe",
+      "name": "MediaPipe",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Google's ML framework for live perception.",
+      "url": "https://mediapipe.dev/"
+    },
+    {
+      "id": "face",
+      "name": "Face++",
+      "category": "Image",
+      "pricing": "Unknown",
+      "description": "Face recognition platform.",
+      "url": "https://www.faceplusplus.com/"
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music generator.",
+      "url": "https://suno.ai/"
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music with vocal control.",
+      "url": "https://udio.com/"
+    },
+    {
+      "id": "aiva",
+      "name": "AIVA",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music composition for 250+ styles with emotional intelligence.",
+      "url": "https://www.aiva.ai/"
+    },
+    {
+      "id": "soundraw",
+      "name": "Soundraw",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Customizable AI music generator with genre mixing and stems.",
+      "url": "https://soundraw.io/"
+    },
+    {
+      "id": "beatoven-ai",
+      "name": "Beatoven.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music for content creators with multimodal prompts and mood detection.",
+      "url": "https://www.beatoven.ai/"
+    },
+    {
+      "id": "mubert",
+      "name": "Mubert",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-generated royalty-free music streaming and creation.",
+      "url": "https://mubert.com/"
+    },
+    {
+      "id": "riffusion",
+      "name": "Riffusion",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music generation with text-to-music, audio extension, and remixing.",
+      "url": "https://www.riffusion.com/"
+    },
+    {
+      "id": "boomy",
+      "name": "Boomy",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Create and monetize AI-generated music with one-click distribution.",
+      "url": "https://boomy.com/"
+    },
+    {
+      "id": "loudly",
+      "name": "Loudly",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music for video content with adaptive soundtracks.",
+      "url": "https://www.loudly.com/"
+    },
+    {
+      "id": "voicetoinstrument-com",
+      "name": "voicetoinstrument.com",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Convert voice to instrument tracks using AI for music production and audio content creation.",
+      "url": "https://voicetoinstrument.com"
+    },
+    {
+      "id": "suede",
+      "name": "Suede",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI music and video generation with automatic on-chain ownership and licensing/royalty routing.",
+      "url": "https://suedeai.ai/"
+    },
+    {
+      "id": "murf-ai",
+      "name": "Murf AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI voice generator.",
+      "url": "https://murf.ai/"
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Audio/video editing with AI transcription, Overdub voice cloning, and filler word removal.",
+      "url": "https://www.descript.com/"
+    },
+    {
+      "id": "otter-ai",
+      "name": "Otter.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI meeting notes and transcription with live collaboration and automated summaries.",
+      "url": "https://otter.ai/"
+    },
+    {
+      "id": "fireflies-ai",
+      "name": "Fireflies.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI meeting assistant with transcription, analytics, and CRM integration.",
+      "url": "https://fireflies.ai/"
+    },
+    {
+      "id": "grain",
+      "name": "Grain",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI meeting recorder with highlight clips and team knowledge base.",
+      "url": "https://grain.com/"
+    },
+    {
+      "id": "jamie",
+      "name": "Jamie",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Bot-free meeting transcription with smart summaries for all platforms.",
+      "url": "https://meetjamie.ai/"
+    },
+    {
+      "id": "tl-dv",
+      "name": "tl;dv",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI meeting recorder with timestamped transcriptions for Zoom, Meet, and Teams.",
+      "url": "https://tldv.io/"
+    },
+    {
+      "id": "supernormal",
+      "name": "Supernormal",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI meeting notes with automated action items and integrations.",
+      "url": "https://supernormal.com/"
+    },
+    {
+      "id": "rev",
+      "name": "Rev",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Transcription and human review option.",
+      "url": "https://www.rev.com/"
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "OpenAI's open-source speech recognition with 100+ language support.",
+      "url": "https://openai.com/research/whisper"
+    },
+    {
+      "id": "assembly-ai",
+      "name": "Assembly AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Speech-to-text API with speaker diarization and content moderation.",
+      "url": "https://www.assemblyai.com/"
+    },
+    {
+      "id": "happyscribe",
+      "name": "HappyScribe",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI transcription with 120+ languages and subtitle export.",
+      "url": "https://www.happyscribe.com/"
+    },
+    {
+      "id": "resemble-ai",
+      "name": "Resemble AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI voice cloning with real-time synthesis and emotion control.",
+      "url": "https://www.resemble.ai/"
+    },
+    {
+      "id": "krisp",
+      "name": "Krisp",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered noise cancellation and meeting transcription.",
+      "url": "https://krisp.ai/"
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "OpenAI's video & audio generation with synchronized dialogue, iOS app.",
+      "url": "https://openai.com/sora"
+    },
+    {
+      "id": "google-veo",
+      "name": "Google Veo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Video model with Ingredients-to-Video, native audio.",
+      "url": "https://deepmind.google/technologies/veo/"
+    },
+    {
+      "id": "kling-ai",
+      "name": "Kling AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Video generation with audio, dialogue, avatars, and editing features.",
+      "url": "https://kling.ai/"
+    },
+    {
+      "id": "minimax-hailuo",
+      "name": "MiniMax Hailuo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Video generation with improved motion.",
+      "url": "https://hailuo.ai/"
+    },
+    {
+      "id": "luma-ray",
+      "name": "Luma Ray",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI video generation with dynamic compositions.",
+      "url": "https://lumalabs.ai/"
+    },
+    {
+      "id": "haiper-ai",
+      "name": "Haiper AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI video generation platform with creative tools.",
+      "url": "https://haiper.ai/"
+    },
+    {
+      "id": "pyramidal-flow",
+      "name": "Pyramidal Flow",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source AI video generation model.",
+      "url": "https://pyramid-flow.github.io/"
+    },
+    {
+      "id": "amazon-nova-reel",
+      "name": "Amazon Nova Reel",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Enterprise-grade AI video with IP indemnification.",
+      "url": "https://aws.amazon.com/ai/generative-ai/"
+    },
+    {
+      "id": "openart",
+      "name": "OpenArt",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "All-in-one AI image and video platform with multiple models.",
+      "url": "https://openart.ai/"
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI avatar video generation for business.",
+      "url": "https://www.synthesia.io/"
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI video generator with hyper-avatars.",
+      "url": "https://www.heygen.com/"
+    },
+    {
+      "id": "pictory",
+      "name": "Pictory",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Text-to-video creation for content creators.",
+      "url": "https://pictory.ai/"
+    },
+    {
+      "id": "lumen5",
+      "name": "Lumen5",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Video creation from text for social media.",
+      "url": "https://lumen5.com/"
+    },
+    {
+      "id": "invideo-ai",
+      "name": "InVideo AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered video creation with templates.",
+      "url": "https://invideo.io/"
+    },
+    {
+      "id": "fliki",
+      "name": "Fliki",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Text-to-video with AI voices and avatars.",
+      "url": "https://fliki.ai/"
+    },
+    {
+      "id": "steve-ai",
+      "name": "Steve AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Animated video creation.",
+      "url": "https://www.steve.ai/"
+    },
+    {
+      "id": "visla",
+      "name": "Visla",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI video storytelling platform.",
+      "url": "https://www.visla.us/"
+    },
+    {
+      "id": "maxvideoai",
+      "name": "MaxVideoAI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Pay-as-you-go AI video generation with model comparison and MCP workflows.",
+      "url": "https://maxvideoai.com"
+    },
+    {
+      "id": "zooop",
+      "name": "ZOOOP",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-native filmmaking workstation for image, video, audio, and lip-sync generation.",
+      "url": "https://zooop.ai"
+    },
+    {
+      "id": "yumcut",
+      "name": "YumCut",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Self-hosted AI workflow for generating finished vertical videos, with a user automation API.",
+      "url": "https://yumcut.com/"
+    },
+    {
+      "id": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Video editing with AI features.",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI pair programmer with coding agent, plan mode, and multi-file editing.",
+      "url": "https://github.com/features/copilot"
+    },
+    {
+      "id": "ideoy",
+      "name": "Ideoy",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "AI meme video generator that remakes this week's memes with one selfie.",
+      "url": "https://ideoy.ai/"
+    },
+    {
+      "id": "introvideo",
+      "name": "IntroVideo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI logo intro generator that turns a logo into an 8-second cinematic intro video in 16:9 or 9:16.",
+      "url": "https://introvideo.io/"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Code editor with native AI features including voice and background coding.",
+      "url": "https://cursor.sh/"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Codeium's AI coding assistant with Cascade agent and deep codebase understanding.",
+      "url": "https://windsurf.com/"
+    },
+    {
+      "id": "augment-code",
+      "name": "Augment Code",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI coding platform.",
+      "url": "https://augmentcode.com/"
+    },
+    {
+      "id": "qodo",
+      "name": "Qodo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI coding platform for code quality, testing, and review (formerly Codium).",
+      "url": "https://www.qodo.ai/"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI code editor with collaborative features and Rust foundation.",
+      "url": "https://zed.dev/"
+    },
+    {
+      "id": "tabnine",
+      "name": "Tabnine",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI code completion for 80+ IDEs with enterprise security.",
+      "url": "https://docs.tabnine.com/main"
+    },
+    {
+      "id": "amazon-codewhisperer",
+      "name": "Amazon CodeWhisperer",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI coding companion with security scanning by AWS.",
+      "url": "https://aws.amazon.com/codewhisperer/"
+    },
+    {
+      "id": "jules",
+      "name": "Jules",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Google's AI coding agent for automated development and bug fixes.",
+      "url": "https://labs.google/jules"
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Anthropic's AI coding tool with plan mode, desktop app, and agentic workflows.",
+      "url": "https://anthropic.com/claude-code"
+    },
+    {
+      "id": "gemini-code-assist",
+      "name": "Gemini Code Assist",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI coding assistant.",
+      "url": "https://cloud.google.com/gemini/docs/codeassist"
+    },
+    {
+      "id": "replit-ghostwriter",
+      "name": "Replit Ghostwriter",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI coding in the browser with deployment.",
+      "url": "https://replit.com/site/ghostwriter"
+    },
+    {
+      "id": "codeium",
+      "name": "Codeium",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI code acceleration tool.",
+      "url": "https://codeium.com/"
+    },
+    {
+      "id": "continue-dev",
+      "name": "Continue.dev",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source AI coding assistant for VS Code & JetBrains with custom models.",
+      "url": "https://continue.dev/"
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source AI pair programmer for terminal with Git integration.",
+      "url": "https://aider.chat/"
+    },
+    {
+      "id": "codet5",
+      "name": "CodeT5",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source code generation by Salesforce.",
+      "url": "https://github.com/salesforce/CodeT5"
+    },
+    {
+      "id": "vercel-v0",
+      "name": "Vercel v0",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered React component generator with shadcn/ui integration.",
+      "url": "https://v0.dev/"
+    },
+    {
+      "id": "tessl",
+      "name": "Tessl",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Spec-driven development framework for AI-native coding with natural language specs.",
+      "url": "https://www.tessl.io/"
+    },
+    {
+      "id": "lovable",
+      "name": "Lovable",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered app builder for rapid full-stack development.",
+      "url": "https://lovable.ai/"
+    },
+    {
+      "id": "supabase-ai",
+      "name": "Supabase AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Backend platform with AI-assisted SQL and database features.",
+      "url": "https://supabase.com/"
+    },
+    {
+      "id": "railway",
+      "name": "Railway",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Infrastructure platform with AI deployment assistance.",
+      "url": "https://railway.app/"
+    },
+    {
+      "id": "builder-io",
+      "name": "Builder.io",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Visual development platform with AI component generation.",
+      "url": "https://www.builder.io/"
+    },
+    {
+      "id": "anima",
+      "name": "Anima",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Design to code conversion for React, Vue, and HTML.",
+      "url": "https://www.animaapp.com/"
+    },
+    {
+      "id": "deno-deploy",
+      "name": "Deno Deploy",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Edge deployment with AI-assisted development.",
+      "url": "https://deno.com/deploy"
+    },
+    {
+      "id": "codeguru",
+      "name": "CodeGuru",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AWS code review service.",
+      "url": "https://aws.amazon.com/codeguru/"
+    },
+    {
+      "id": "deepcode",
+      "name": "DeepCode",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered code review.",
+      "url": "https://www.deepcode.ai/"
+    },
+    {
+      "id": "sonarqube",
+      "name": "SonarQube",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Code quality analysis.",
+      "url": "https://www.sonarqube.org/"
+    },
+    {
+      "id": "perplexity-comet",
+      "name": "Perplexity Comet",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI-powered browser with search features.",
+      "url": "https://www.perplexity.ai/comet"
+    },
+    {
+      "id": "chatgpt-search",
+      "name": "ChatGPT Search",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "OpenAI's real-time web search with citations and shopping.",
+      "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+    },
+    {
+      "id": "google-ai-overview",
+      "name": "Google AI Overview",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI-enhanced search feature.",
+      "url": "https://ai.google/"
+    },
+    {
+      "id": "genspark",
+      "name": "Genspark",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI search engine with multi-agent architecture and Sparkpages.",
+      "url": "https://genspark.ai/"
+    },
+    {
+      "id": "you-com",
+      "name": "You.com",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI search with personalization, privacy focus, and custom AI modes.",
+      "url": "https://you.com/"
+    },
+    {
+      "id": "kagi",
+      "name": "Kagi",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI search engine.",
+      "url": "https://kagi.com/"
+    },
+    {
+      "id": "bing-chat",
+      "name": "Bing Chat",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Microsoft's AI-powered search with Copilot integration.",
+      "url": "https://www.microsoft.com/en-us/edge/features/bing-chat"
+    },
+    {
+      "id": "brave-search",
+      "name": "Brave Search",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Independent search with AI Summarizer and privacy focus.",
+      "url": "https://search.brave.com/"
+    },
+    {
+      "id": "arc-search",
+      "name": "Arc Search",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI-powered mobile search browser with Browse for Me feature.",
+      "url": "https://arc.net/search"
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Neural search API for finding similar content and semantic search.",
+      "url": "https://exa.ai/"
+    },
+    {
+      "id": "keenable",
+      "name": "Keenable",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Web search and page-fetch API for AI agents that returns clean markdown, with Python and TypeScript SDKs, a CLI and a hosted MCP server.",
+      "url": "https://keenable.ai/"
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI-powered academic research tool.",
+      "url": "https://www.semanticscholar.org/"
+    },
+    {
+      "id": "elicit",
+      "name": "Elicit",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI research assistant for literature review.",
+      "url": "https://elicit.org/"
+    },
+    {
+      "id": "notebooklm",
+      "name": "NotebookLM",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Google's AI research and note-taking assistant.",
+      "url": "https://notebooklm.google/"
+    },
+    {
+      "id": "deep-research",
+      "name": "Deep Research",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "OpenAI research agent for multi-step web research with cited reports.",
+      "url": "https://openai.com/index/introducing-deep-research/"
+    },
+    {
+      "id": "researchgate",
+      "name": "ResearchGate",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Scientific network with AI features.",
+      "url": "https://www.researchgate.net/"
+    },
+    {
+      "id": "consensus",
+      "name": "Consensus",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI-powered research engine for scientific papers.",
+      "url": "https://consensus.app/"
+    },
+    {
+      "id": "scite",
+      "name": "Scite",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Smart citations for research validation.",
+      "url": "https://scite.ai/"
+    },
+    {
+      "id": "connected-papers",
+      "name": "Connected Papers",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Visual academic paper exploration.",
+      "url": "https://www.connectedpapers.com/"
+    },
+    {
+      "id": "citeme",
+      "name": "CiteMe",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI-powered academic citation generator that searches 11+ scholarly databases and formats references in 40+ citation styles.",
+      "url": "https://citeme.app/"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Anthropic's model family for coding, agents, and reasoning.",
+      "url": "https://anthropic.com/claude"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Google's multimodal model with Deep Think mode.",
+      "url": "https://deepmind.google/gemini/"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "xAI's flagship models with Think mode, DeepSearch, and image generation.",
+      "url": "https://x.ai/"
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Open-source models: 675B MoE Large, small multimodal Ministral, Apache 2.0.",
+      "url": "https://mistral.ai/"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Open-source reasoning models, MoE architecture.",
+      "url": "https://deepseek.com/"
+    },
+    {
+      "id": "llama",
+      "name": "LLaMA",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Meta's MoE models: 109B Scout (10M ctx), 400B Maverick multimodal.",
+      "url": "https://ai.meta.com/llama/"
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Alibaba's trillion-parameter hybrid with vision-language support.",
+      "url": "https://qwenlm.github.io/"
+    },
+    {
+      "id": "glm",
+      "name": "GLM",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Zhipu's 130B model with MIT license.",
+      "url": "https://github.com/THUDM/GLM-4"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Moonshot AI's Chinese LLM with open research.",
+      "url": "https://moonshot.cn/"
+    },
+    {
+      "id": "gemma",
+      "name": "Gemma",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Google's lightweight open model with Gemma license.",
+      "url": "https://ai.google.dev/gemma"
+    },
+    {
+      "id": "falcon",
+      "name": "Falcon",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Open-source LLM by TII with improved performance.",
+      "url": "https://falconllm.tii.ae/"
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Framework for building LLM applications with chains, agents, and memory.",
+      "url": "https://langchain.com/"
+    },
+    {
+      "id": "llamaindex",
+      "name": "LlamaIndex",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Data framework for LLM applications with RAG and data connectors.",
+      "url": "https://www.llamaindex.ai/"
+    },
+    {
+      "id": "haystack",
+      "name": "Haystack",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "NLP framework for building search systems and RAG pipelines.",
+      "url": "https://haystack.deepset.ai/"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "ML model hub with models, datasets, and Inference Endpoints.",
+      "url": "https://huggingface.co/"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Unified API for 100+ LLMs with cost optimization and fallbacks.",
+      "url": "https://openrouter.ai/"
+    },
+    {
+      "id": "straitly",
+      "name": "Straitly",
+      "category": "Chatbot",
+      "pricing": "Paid",
+      "description": "OpenAI-compatible AI gateway that reaches models from multiple providers, including Claude, GPT, Gemini, Grok and DeepSeek, through one API key.",
+      "url": "https://straitly.ai/"
+    },
+    {
+      "id": "apiclaw",
+      "name": "APIClaw",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Flat-rate OpenAI-compatible AI API (Claude, GPT, Kimi, Qwen, DeepSeek, GLM), $19–$129/mo, 50 free trial.",
+      "url": "https://apiclaw.biz"
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Inference and fine-tuning platform for open-source LLMs.",
+      "url": "https://together.ai/"
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Run open-source models in the cloud with simple API.",
+      "url": "https://replicate.com/"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Run LLMs locally with simple CLI and model library.",
+      "url": "https://ollama.ai/"
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Desktop app for running local LLMs with chat UI.",
+      "url": "https://lmstudio.ai/"
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "High-throughput LLM serving with PagedAttention.",
+      "url": "https://vllm.ai/"
+    },
+    {
+      "id": "anyscale",
+      "name": "Anyscale",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Scalable LLM deployment with Ray framework.",
+      "url": "https://www.anyscale.com/"
+    },
+    {
+      "id": "future-agi",
+      "name": "Future AGI",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Open-source self-hostable end-to-end agent engineering and optimization platform unifying tracing, evaluation, simulation, datasets, gateway, and guardrails in one feedback loop.",
+      "url": "https://github.com/future-agi/future-agi"
+    },
+    {
+      "id": "khan-academy",
+      "name": "Khan Academy",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Educational platform with Khanmigo AI tutor powered by GPT-4.",
+      "url": "https://www.khanacademy.org/"
+    },
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Online courses with AI recommendations and career coaching.",
+      "url": "https://www.coursera.org/"
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Language learning with Duolingo Max AI features and roleplay.",
+      "url": "https://www.duolingo.com/"
+    },
+    {
+      "id": "socratic-by-google",
+      "name": "Socratic by Google",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI homework helper with step-by-step explanations.",
+      "url": "https://socratic.org/"
+    },
+    {
+      "id": "photomath",
+      "name": "Photomath",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Math problem solver with camera scanning and explanations.",
+      "url": "https://photomath.com/"
+    },
+    {
+      "id": "quizlet",
+      "name": "Quizlet",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered flashcards and study tools with Q-Chat tutor.",
+      "url": "https://quizlet.com/"
+    },
+    {
+      "id": "brainly",
+      "name": "Brainly",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Homework help with AI explanations and expert answers.",
+      "url": "https://brainly.com/"
+    },
+    {
+      "id": "synthesis",
+      "name": "Synthesis",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI math tutoring for kids with problem-solving focus.",
+      "url": "https://www.synthesis.com/"
+    },
+    {
+      "id": "cognii",
+      "name": "Cognii",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI tutoring with natural language assessment.",
+      "url": "https://www.cognii.com/"
+    },
+    {
+      "id": "carnegie-learning",
+      "name": "Carnegie Learning",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered math and literacy solutions for schools.",
+      "url": "https://www.carnegielearning.com/"
+    },
+    {
+      "id": "papers-with-code",
+      "name": "Papers with Code",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "ML research papers and code.",
+      "url": "https://paperswithcode.com/"
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-access research archive.",
+      "url": "https://arxiv.org/"
+    },
+    {
+      "id": "google-scholar",
+      "name": "Google Scholar",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Academic search engine.",
+      "url": "https://scholar.google.com/"
+    },
+    {
+      "id": "hubspot-ai",
+      "name": "HubSpot AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "CRM with AI Breeze for content, chatbots, and predictive lead scoring.",
+      "url": "https://www.hubspot.com/"
+    },
+    {
+      "id": "meta-business-ai",
+      "name": "Meta Business AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI assistant for ads, WhatsApp, and Messenger with campaign automation.",
+      "url": "https://www.meta.com/"
+    },
+    {
+      "id": "gong",
+      "name": "Gong",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Revenue intelligence platform with AI call analysis and deal insights.",
+      "url": "https://www.gong.io/"
+    },
+    {
+      "id": "clari",
+      "name": "Clari",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Revenue platform with AI forecasting and pipeline management.",
+      "url": "https://www.clari.com/"
+    },
+    {
+      "id": "outreach",
+      "name": "Outreach",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Sales engagement platform with AI-powered sequences.",
+      "url": "https://www.outreach.io/"
+    },
+    {
+      "id": "apollo-io",
+      "name": "Apollo.io",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Sales intelligence with AI prospecting and engagement.",
+      "url": "https://www.apollo.io/"
+    },
+    {
+      "id": "pardot",
+      "name": "Pardot",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "B2B marketing automation with Einstein AI insights.",
+      "url": "https://www.pardot.com/"
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Conversational marketing platform with AI chatbots.",
+      "url": "https://www.drift.com/"
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI email coach for sales with real-time suggestions.",
+      "url": "https://www.lavender.ai/"
+    },
+    {
+      "id": "seamless-ai",
+      "name": "Seamless.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered B2B lead generation and prospecting.",
+      "url": "https://seamless.ai/"
+    },
+    {
+      "id": "dynamic-yield",
+      "name": "Dynamic Yield",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Personalization platform.",
+      "url": "https://www.dynamicyield.com/"
+    },
+    {
+      "id": "yotpo",
+      "name": "Yotpo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Customer reviews and loyalty.",
+      "url": "https://www.yotpo.com/"
+    },
+    {
+      "id": "klevu",
+      "name": "Klevu",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered site search.",
+      "url": "https://www.klevu.com/"
+    },
+    {
+      "id": "searchspring",
+      "name": "Searchspring",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "E-commerce search and merchandising.",
+      "url": "https://searchspring.com/"
+    },
+    {
+      "id": "jobmirror",
+      "name": "JobMirror",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI career toolkit that provides resume review, job fit analysis, and document generation.",
+      "url": "https://jobmirror.app"
+    },
+    {
+      "id": "jobscan",
+      "name": "Jobscan",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Resume and LinkedIn optimization with ATS keyword matching.",
+      "url": "https://www.jobscan.co/"
+    },
+    {
+      "id": "resume-worded",
+      "name": "Resume Worded",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI resume and LinkedIn feedback with score and targeted advice.",
+      "url": "https://resumeworded.com/"
+    },
+    {
+      "id": "kickresume",
+      "name": "Kickresume",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI resume builder with templates and job matching.",
+      "url": "https://www.kickresume.com/"
+    },
+    {
+      "id": "unity-ai",
+      "name": "Unity AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Contextual AI assistance, Muse behaviors, and asset generation.",
+      "url": "https://unity.com/products/ai"
+    },
+    {
+      "id": "promethean-ai",
+      "name": "Promethean AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI assistant for 3D environment creation and level design.",
+      "url": "https://www.prometheanai.com/"
+    },
+    {
+      "id": "inworld-ai",
+      "name": "Inworld AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI characters for games with Microsoft Xbox partnership and emotional intelligence.",
+      "url": "https://www.inworld.ai/"
+    },
+    {
+      "id": "convai",
+      "name": "Convai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Conversational AI for games with voice and animation sync.",
+      "url": "https://convai.com/"
+    },
+    {
+      "id": "nvidia-ace",
+      "name": "NVIDIA ACE",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-driven digital humans with speech, animation, and lip sync.",
+      "url": "https://www.nvidia.com/en-us/ai/"
+    },
+    {
+      "id": "roblox-cube",
+      "name": "Roblox Cube",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Generative AI tool for Roblox game creation with natural language.",
+      "url": "https://www.roblox.com/"
+    },
+    {
+      "id": "scenario",
+      "name": "Scenario",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-generated game assets with consistent art styles.",
+      "url": "https://www.scenario.gg/"
+    },
+    {
+      "id": "ludo-ai",
+      "name": "Ludo.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI game design research and ideation platform.",
+      "url": "https://ludo.ai/"
+    },
+    {
+      "id": "latitude-ai",
+      "name": "Latitude AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI storytelling and game experiences platform.",
+      "url": "https://latitude.io/"
+    },
+    {
+      "id": "character-ai",
+      "name": "Character.AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Create and chat with AI characters and companions.",
+      "url": "https://beta.character.ai/"
+    },
+    {
+      "id": "respawnstack",
+      "name": "RespawnStack",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Directory of AI tools for game developers.",
+      "url": "https://respawnstack.com"
+    },
+    {
+      "id": "replika",
+      "name": "Replika",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI companion and mental wellness chatbot.",
+      "url": "https://replika.ai/"
+    },
+    {
+      "id": "ai-dungeon",
+      "name": "AI Dungeon",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-powered text adventure and storytelling.",
+      "url": "https://aidungeon.io/"
+    },
+    {
+      "id": "novelai",
+      "name": "NovelAI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI storytelling and image generation platform.",
+      "url": "https://novelai.net/"
+    },
+    {
+      "id": "chai",
+      "name": "Chai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Platform for chatting with AI personalities.",
+      "url": "https://chai.ml/"
+    },
+    {
+      "id": "make-integromat",
+      "name": "Make (Integromat)",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Visual automation platform with AI workflows and 2000+ apps.",
+      "url": "https://www.make.com/"
+    },
+    {
+      "id": "outsystems-agent-workbench",
+      "name": "OutSystems Agent Workbench",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Low-code platform for building AI agents.",
+      "url": "https://www.outsystems.com/"
+    },
+    {
+      "id": "base44",
+      "name": "Base44",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "AI app builder with natural language development.",
+      "url": "https://base44.com/"
+    },
+    {
+      "id": "microsoft-power-platform",
+      "name": "Microsoft Power Platform",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Low-code development platform with Copilot AI.",
+      "url": "https://powerplatform.microsoft.com/"
+    },
+    {
+      "id": "google-appsheet",
+      "name": "Google AppSheet",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "No-code app development platform.",
+      "url": "https://www.appsheet.com/"
+    },
+    {
+      "id": "bubble",
+      "name": "Bubble",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Visual programming platform.",
+      "url": "https://bubble.io/"
+    },
+    {
+      "id": "glide",
+      "name": "Glide",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "No-code app builder.",
+      "url": "https://www.glideapps.com/"
+    },
+    {
+      "id": "adalo",
+      "name": "Adalo",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "No-code mobile app builder.",
+      "url": "https://www.adalo.com/"
+    },
+    {
+      "id": "flutterflow",
+      "name": "FlutterFlow",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Visual Flutter app builder.",
+      "url": "https://flutterflow.io/"
+    },
+    {
+      "id": "softr",
+      "name": "Softr",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "No-code web app builder.",
+      "url": "https://www.softr.io/"
+    },
+    {
+      "id": "suriya",
+      "name": "Suriya",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "AI app builder for Thai small businesses.",
+      "url": "https://suriya.ai"
+    },
+    {
+      "id": "lindy-ai",
+      "name": "Lindy.ai",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "No-code AI agent platform for task automation with integrations.",
+      "url": "https://lindy.ai/"
+    },
+    {
+      "id": "lindy-build",
+      "name": "Lindy Build",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Visual builder for AI agents with workflow automation.",
+      "url": "https://lindy.ai/build"
+    },
+    {
+      "id": "intercom-fin",
+      "name": "Intercom Fin",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "AI support agent that learns from help centers.",
+      "url": "https://www.intercom.com/"
+    },
+    {
+      "id": "tidio",
+      "name": "Tidio",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "AI chatbot with Lyro agent for e-commerce support and live chat.",
+      "url": "https://tidio.com/"
+    },
+    {
+      "id": "voiceflow",
+      "name": "Voiceflow",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Conversation design platform for AI assistants with team collaboration.",
+      "url": "https://www.voiceflow.com/"
+    },
+    {
+      "id": "chatfuel",
+      "name": "Chatfuel",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Chatbot platform for marketing automation on WhatsApp and Facebook.",
+      "url": "https://chatfuel.com/"
+    },
+    {
+      "id": "manychat",
+      "name": "ManyChat",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Chat marketing platform for Instagram, WhatsApp, and Messenger.",
+      "url": "https://manychat.com/"
+    },
+    {
+      "id": "dialogflow",
+      "name": "Dialogflow",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Google's conversational AI platform with integration.",
+      "url": "https://cloud.google.com/dialogflow"
+    },
+    {
+      "id": "rasa",
+      "name": "Rasa",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Open-source conversational AI framework for enterprise.",
+      "url": "https://rasa.com/"
+    },
+    {
+      "id": "botpress",
+      "name": "Botpress",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Open-source chatbot builder with LLM support and visual flows.",
+      "url": "https://botpress.com/"
+    },
+    {
+      "id": "chatbase",
+      "name": "Chatbase",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Custom GPT chatbots trained on your data with analytics.",
+      "url": "https://chatbase.co/"
+    },
+    {
+      "id": "dante-ai",
+      "name": "Dante AI",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "AI chatbot builder with knowledge base and multi-platform deployment.",
+      "url": "https://dante-ai.com/"
+    },
+    {
+      "id": "coze",
+      "name": "Coze",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "ByteDance's AI chatbot platform with plugins and workflows.",
+      "url": "https://www.coze.com/"
+    },
+    {
+      "id": "what-if-tool",
+      "name": "What-If Tool",
+      "category": "Education",
+      "pricing": "Unknown",
+      "description": "Google's ML interpretability tool.",
+      "url": "https://pair-code.github.io/what-if-tool/"
+    },
+    {
+      "id": "lime",
+      "name": "LIME",
+      "category": "Education",
+      "pricing": "Unknown",
+      "description": "Local interpretable model explanations.",
+      "url": "https://github.com/marcotcr/lime"
+    },
+    {
+      "id": "shap",
+      "name": "SHAP",
+      "category": "Education",
+      "pricing": "Unknown",
+      "description": "Explain machine learning models.",
+      "url": "https://github.com/slundberg/shap"
+    },
+    {
+      "id": "ibm-watson-openscale",
+      "name": "IBM Watson OpenScale",
+      "category": "Education",
+      "pricing": "Unknown",
+      "description": "AI governance platform.",
+      "url": "https://www.ibm.com/cloud/watson-openscale"
+    },
+    {
+      "id": "microsoft-responsible-ai",
+      "name": "Microsoft Responsible AI",
+      "category": "Education",
+      "pricing": "Unknown",
+      "description": "AI ethics framework.",
+      "url": "https://www.microsoft.com/en-us/ai/responsible-ai"
+    },
+    {
+      "id": "google-ai-principles",
+      "name": "Google AI Principles",
+      "category": "Education",
+      "pricing": "Unknown",
+      "description": "AI ethics guidelines.",
+      "url": "https://ai.google/principles/"
+    },
+    {
+      "id": "mlflow",
+      "name": "MLflow",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source ML lifecycle management with LLMOps features.",
+      "url": "https://mlflow.org/"
+    },
+    {
+      "id": "kubeflow",
+      "name": "Kubeflow",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "ML workflows on Kubernetes with pipelines and serving.",
+      "url": "https://www.kubeflow.org/"
+    },
+    {
+      "id": "dvc",
+      "name": "DVC",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Data version control for ML projects with experiment tracking.",
+      "url": "https://dvc.org/"
+    },
+    {
+      "id": "weights-and-biases",
+      "name": "Weights & Biases",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "ML experiment tracking with Weave for LLM evaluation.",
+      "url": "https://wandb.ai/"
+    },
+    {
+      "id": "estuary-flow",
+      "name": "Estuary Flow",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Real-time data automation platform with low-latency streaming.",
+      "url": "https://estuary.dev/"
+    },
+    {
+      "id": "informatica",
+      "name": "Informatica",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Data integration with AI-powered transformations and CLAIRE.",
+      "url": "https://www.informatica.com/"
+    },
+    {
+      "id": "alteryx",
+      "name": "Alteryx",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Data analytics and automation with AI assistant AiDIN.",
+      "url": "https://www.alteryx.com/"
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Serverless cloud for AI with GPU instances and autoscaling.",
+      "url": "https://modal.com/"
+    },
+    {
+      "id": "comet-ml",
+      "name": "Comet ML",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "ML experiment tracking with model monitoring.",
+      "url": "https://www.comet.com/"
+    },
+    {
+      "id": "clearml",
+      "name": "ClearML",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source MLOps platform with experiment tracking.",
+      "url": "https://clear.ml/"
+    },
+    {
+      "id": "bentoml",
+      "name": "BentoML",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Framework for serving ML models with OpenLLM.",
+      "url": "https://github.com/bentoml/BentoML"
+    },
+    {
+      "id": "autogpt",
+      "name": "AutoGPT",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Autonomous AI agent for task automation with memory and web access.",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    {
+      "id": "crewai",
+      "name": "CrewAI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Framework for building role-based AI agent teams.",
+      "url": "https://crewai.com/"
+    },
+    {
+      "id": "agentgpt",
+      "name": "AgentGPT",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser-based autonomous AI agent creation with no setup.",
+      "url": "https://agentgpt.reworkd.ai/"
+    },
+    {
+      "id": "autogen",
+      "name": "AutoGen",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Microsoft's framework for multi-agent AI with parallel execution and event-driven architecture.",
+      "url": "https://github.com/microsoft/autogen"
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "LangChain's framework for production AI agents with checkpointing and persistence.",
+      "url": "https://langchain-ai.github.io/langgraph/"
+    },
+    {
+      "id": "openai-swarm",
+      "name": "OpenAI Swarm",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Lightweight multi-agent orchestration by OpenAI.",
+      "url": "https://github.com/openai/swarm"
+    },
+    {
+      "id": "phidata",
+      "name": "Phidata",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Framework for building AI assistants with memory, knowledge, and tools.",
+      "url": "https://phidata.com/"
+    },
+    {
+      "id": "langflow",
+      "name": "LangFlow",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Visual framework for building LangChain flows with drag-and-drop.",
+      "url": "https://github.com/logspace-ai/langflow"
+    },
+    {
+      "id": "flowise",
+      "name": "Flowise",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Drag & drop UI for LangChain applications with 100+ integrations.",
+      "url": "https://github.com/FlowiseAI/Flowise"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Workflow automation with 400+ AI nodes and integrations.",
+      "url": "https://n8n.io/"
+    },
+    {
+      "id": "relevance-ai",
+      "name": "Relevance AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Build and deploy AI workforce with no-code agents and custom tools.",
+      "url": "https://relevanceai.com/"
+    },
+    {
+      "id": "devin-ai",
+      "name": "Devin AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Autonomous AI software developer agent for full SDLC.",
+      "url": "https://cognition.ai/"
+    },
+    {
+      "id": "harvey-ai",
+      "name": "Harvey AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI agent for automating legal workflows and contract review.",
+      "url": "https://harvey.ai/"
+    },
+    {
+      "id": "dust",
+      "name": "Dust",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI assistant builder for enterprise with custom agents and data sources.",
+      "url": "https://dust.tt/"
+    },
+    {
+      "id": "tensorflow-js",
+      "name": "Tensorflow.js",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "ML in the browser.",
+      "url": "https://www.tensorflow.org/js"
+    },
+    {
+      "id": "core-ml",
+      "name": "Core ML",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Apple's ML framework.",
+      "url": "https://developer.apple.com/documentation/coreml"
+    },
+    {
+      "id": "onnx",
+      "name": "ONNX",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open neural network exchange.",
+      "url": "https://onnx.ai/"
+    },
+    {
+      "id": "apache-mxnet",
+      "name": "Apache MXNet",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Deep learning framework.",
+      "url": "https://mxnet.apache.org/"
+    },
+    {
+      "id": "fast-ai",
+      "name": "Fast.ai",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Practical deep learning course.",
+      "url": "https://www.fast.ai/"
+    },
+    {
+      "id": "coursera-ai-courses",
+      "name": "Coursera AI Courses",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Online AI and ML courses.",
+      "url": "https://www.coursera.org/browse/data-science/machine-learning"
+    },
+    {
+      "id": "edx-ai-programs",
+      "name": "edX AI Programs",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "University-level AI programs.",
+      "url": "https://www.edx.org/learn/artificial-intelligence"
+    },
+    {
+      "id": "towards-data-science",
+      "name": "Towards Data Science",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Medium publication for data science.",
+      "url": "https://towardsdatascience.com/"
+    },
+    {
+      "id": "ml-paper-implementations",
+      "name": "ML Paper Implementations",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Research paper implementations.",
+      "url": "https://github.com/lucidrains"
+    },
+    {
+      "id": "drevon",
+      "name": "Drevon",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "Mac app that connects to your Claude Code or Codex and turns it into an end-to-end GTM operator: research, grunt work, analysis and actions across your stack from a single prompt, in your own browser with your own logins.",
+      "url": "https://www.drevon.dev"
+    },
+    {
+      "id": "lognorm",
+      "name": "LogNorm",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "SEO and AI-visibility platform that hands a ranked growth backlog to AI agents over MCP.",
+      "url": "https://lognorm.com/"
+    },
+    {
+      "id": "modelvram",
+      "name": "ModelVRAM",
+      "category": "Chatbot",
+      "pricing": "Free",
+      "description": "Browser-based calculator that estimates the GPU memory an LLM needs for inference or fine-tuning (weights, KV cache and overhead) from the model's Hugging Face config, and lists the GPUs and Macs that fit.",
+      "url": "https://modelvram.com/"
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-moderated customer interviews for market research.",
+      "url": "https://pulsecorp.co"
+    },
+    {
+      "id": "teletraff",
+      "name": "TeleTraff",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "Browser-based panel for Telegram promotion and advertising that writes AI comments on channel posts, invites audiences, sends DM campaigns, and lets AI handle dialogs with leads.",
+      "url": "https://teletraff.com/en"
+    },
+    {
+      "id": "visual-maker-ai",
+      "name": "Visual Maker AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Web workspace for generating images, turning photos into short videos, and breaking scripts into scenes and clips with models such as Veo, Seedance, and Kling.",
+      "url": "https://visualmakerai.com/"
+    },
+    {
+      "id": "wan-3-5",
+      "name": "Wan 3.5",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser-based AI video generator for text-to-video and image-to-video creation.",
+      "url": "https://wan35.app/"
+    },
+    {
+      "id": "multi-upload-tool",
+      "name": "Multi Upload Tool",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Schedules one video to TikTok, YouTube Shorts, Instagram, Facebook, LinkedIn, Pinterest, Bluesky, Threads, and X from a dashboard, REST API, or MCP server that lets Claude, ChatGPT, and Cursor create posts.",
+      "url": "https://multi-upload-tool.com/"
+    },
+    {
+      "id": "descriptra",
+      "name": "Descriptra",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI product description generator and GEO/SEO catalog optimizer for e-commerce in 22 languages.",
+      "url": "https://descriptra.com/"
+    },
+    {
+      "id": "proremover",
+      "name": "ProRemover",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser AI tool to remove objects, people, text, and watermarks from photos.",
+      "url": "https://proremover.io/"
+    },
+    {
+      "id": "wedding-ai",
+      "name": "Wedding AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI wedding invitation video maker that turns templates, names, and photos into an HD MP4.",
+      "url": "https://weddingai.studio/"
+    },
+    {
+      "id": "addogs",
+      "name": "AdDogs",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "AI ad creative generator that clones winning ad designs and applies your product photo and brand identity.",
+      "url": "https://www.addogs.ai/"
+    },
+    {
+      "id": "agent-qa",
+      "name": "agent-qa",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Self-improving natural-language web, Android and iOS testing with advanced memidex memory, a CLI, dashboard and MCP tools.",
+      "url": "https://github.com/vostride/agent-qa"
+    },
+    {
+      "id": "ai-crying-effect",
+      "name": "AI Crying Effect",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "Turns one adult portrait into a short AI crying-effect video, ordered by email without an account.",
+      "url": "https://aicryingeffect.app/"
+    },
+    {
+      "id": "ai-ebook-pro",
+      "name": "AI eBook Pro",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "AI eBook generator that writes a full book with chapters and a cover from one sentence, with PDF, EPUB and DOCX export.",
+      "url": "https://aiebookpro.com/"
+    },
+    {
+      "id": "aitoolindex",
+      "name": "AIToolIndex",
+      "category": "Chatbot",
+      "pricing": "Free",
+      "description": "Searchable directory for comparing AI tools by use case, pricing, and workflow fit.",
+      "url": "https://aitoolindex.io/"
+    },
+    {
+      "id": "aitrustlist",
+      "name": "AITrustList",
+      "category": "Chatbot",
+      "pricing": "Free",
+      "description": "Ranks AI tools by estimated monthly visits and traffic growth, with editorial reviews.",
+      "url": "https://aitrustlist.com/"
+    },
+    {
+      "id": "alphadrama",
+      "name": "AlphaDrama",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Generates vertical video episodes with reusable characters and creates video ads from product photos.",
+      "url": "https://www.getalphadrama.com/"
+    },
+    {
+      "id": "api-market-mcp-gateway",
+      "name": "API.market MCP Gateway",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Hosted MCP gateway connecting AI agents to 1,500+ APIs for tool discovery, execution, usage checks, and subscriptions.",
+      "url": "https://api.market/mcp"
+    },
+    {
+      "id": "applore",
+      "name": "APPLORE",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI app icon generator with a reference library of 18,000+ real App Store and Google Play icons.",
+      "url": "https://applore.app/ai-app-icon-generator"
+    },
+    {
+      "id": "arcmira",
+      "name": "Arcmira: YouTube Transcript Search",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Search YouTube transcripts for timestamped quotes, speaker appearances, sponsors and recommendations through an app, API and MCP connection.",
+      "url": "https://arcmira.com"
+    },
+    {
+      "id": "asyntai",
+      "name": "Asyntai",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "No-code chatbot builder that connects to your business data and integrates with websites and messaging channels.",
+      "url": "https://asyntai.com/"
+    },
+    {
+      "id": "ats-checker",
+      "name": "ATS Checker",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI resume checker that inspects ATS parsing, compares resumes against job descriptions, and suggests targeted edits.",
+      "url": "https://atschecker.app/"
+    },
+    {
+      "id": "audio-cutter-ai",
+      "name": "Audio Cutter AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser-based AI audio editor that cuts, trims, and splits recordings using natural-language prompts and topic search.",
+      "url": "https://audiocutter.ai/"
+    },
+    {
+      "id": "automater-ai",
+      "name": "AUTOMATER.ai",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Tray app that keeps track of the AI coding agents you run, with a searchable library of past sessions, a flag when an agent is waiting on you, and usage tracking across providers.",
+      "url": "https://automater.ai/"
+    },
+    {
+      "id": "breatic",
+      "name": "Breatic",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Collaborative workspace combining shared documents, an AI media canvas, and reviewable agent proposals.",
+      "url": "https://github.com/orime-org/breatic"
+    },
+    {
+      "id": "brewpage",
+      "name": "BrewPage",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Hosting for AI agents that publishes generated HTML pages, Markdown, static sites, files and JSON to temporary HTTPS links through an API, an MCP server or a GitHub Action, with no signup or API key.",
+      "url": "https://brewpage.app/"
+    },
+    {
+      "id": "bulkpublish",
+      "name": "BulkPublish",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI-agent API and MCP server for multi-platform social publishing.",
+      "url": "https://www.bulkpublish.com/"
+    },
+    {
+      "id": "careerboom",
+      "name": "CareerBoom",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Matches job seekers with openings, tailors resumes and cover letters, and tracks applications.",
+      "url": "https://careerboom.ai/"
+    },
+    {
+      "id": "citepod",
+      "name": "CitePod",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Turns study notes into an AI-generated study podcast with transcript, topic coverage, and recall questions.",
+      "url": "https://citepod.com/"
+    },
+    {
+      "id": "clipreap",
+      "name": "ClipReap",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser-based AI video clipper for turning YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips, with full-frame layout options to keep slides or gameplay visible.",
+      "url": "https://freeaiclipper.com/"
+    },
+    {
+      "id": "clout",
+      "name": "Clout",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser-based AI creative studio for building consistent characters, generating images and videos, and faceless clips.",
+      "url": "https://www.tryclout.ai/"
+    },
+    {
+      "id": "codex-lookout",
+      "name": "Codex Lookout",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Local-first macOS companion for monitoring and steering Codex Desktop tasks from a phone browser.",
+      "url": "https://github.com/makorise/codex-local-hub"
+    },
+    {
+      "id": "codex-profiles",
+      "name": "codex-profiles",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "CLI tool for launching OpenAI Codex CLI and ChatGPT Desktop with isolated CODEX_HOME profiles and local state.",
+      "url": "https://github.com/Ducksss/codex-profiles"
+    },
+    {
+      "id": "creatorskills",
+      "name": "CreatorSkills",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Marketplace for AI skills (SKILL.md format) for content creators covering YouTube scripting, sponsorship analysis, content repurposing, and audience growth.",
+      "url": "https://creatorskills.co"
+    },
+    {
+      "id": "cutora-ai",
+      "name": "Cutora AI",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "AI video editor for talking-head videos that cuts pauses, false starts, and retakes, cleans audio, corrects color, and adds captions, zooms, and on-screen text on an editable timeline.",
+      "url": "https://usecutora.com/"
+    },
+    {
+      "id": "cv-cm-v",
+      "name": "cv.cm/v",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Free in-browser AI photo to video: on-device depth estimation turns one image into a 3D camera-move MP4, nothing uploaded. The same site also has local AI image and music generators.",
+      "url": "https://cv.cm/en/v/"
+    },
+    {
+      "id": "datacircle",
+      "name": "Datacircle",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "Benchmark directory and keyless MCP server for comparing Go-To-Market (GTM) APIs by accuracy, speed, and pricing.",
+      "url": "https://datacircle.dev/"
+    },
+    {
+      "id": "design-os-studio",
+      "name": "DESIGN:OS Studio",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Free GPU-accelerated native interface design tool built in Rust that opens Figma files and exposes MCP tools for agents.",
+      "url": "https://jangtrinh.github.io/design-os-studio/"
+    },
+    {
+      "id": "disconfirmai",
+      "name": "DisconfirmAI",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Investment research site that helps you look for evidence against your thesis, with daily reading from public sources, research on filings and data, and a radar that checks for changes against conditions you set.",
+      "url": "https://disconfirmai.com/en"
+    },
+    {
+      "id": "dropslop",
+      "name": "DropSlop",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Highlights phrases that match common AI writing patterns for editorial review, with API and MCP access.",
+      "url": "https://dropslop.ai/"
+    },
+    {
+      "id": "durofy",
+      "name": "Durofy",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI magazine cover generator that turns photos into styled covers with art-directed templates.",
+      "url": "https://durofy.com/"
+    },
+    {
+      "id": "earlylore",
+      "name": "EarlyLore",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Helps founders evaluate product ideas by comparing competitors and assessing demand.",
+      "url": "https://earlylore.com/"
+    },
+    {
+      "id": "editableimage",
+      "name": "EditableImage",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Converts flat images into editable PowerPoint slides, draw.io diagrams, layered PSD files, or formatted Markdown.",
+      "url": "https://editableimage.com/"
+    },
+    {
+      "id": "effect-video",
+      "name": "Effect Video",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI photo-to-video tool with viral effect templates for short vertical clips.",
+      "url": "https://effect.video/"
+    },
+    {
+      "id": "elispeak",
+      "name": "Elispeak",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI English speaking coach for live voice conversations on everyday, work, travel, and IELTS/TOEFL topics.",
+      "url": "https://app.elispeak.com/"
+    },
+    {
+      "id": "enhanciar",
+      "name": "Enhanciar",
+      "category": "Automation",
+      "pricing": "Paid",
+      "description": "Company knowledge assistant that answers questions across Slack, Gmail, Notion, Drive, and GitHub with source links.",
+      "url": "https://enhanciar.in/"
+    },
+    {
+      "id": "extrabrain",
+      "name": "ExtraBrain",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI copilot for live interviews and meetings.",
+      "url": "https://extrabrain.app/"
+    },
+    {
+      "id": "falcoscan",
+      "name": "FalcoScan",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "AI market intelligence directory tracking 8,000+ AI products across 30 markets with rankings and an AI Graveyard.",
+      "url": "https://falcoscan.com/"
+    },
+    {
+      "id": "fix-this-page",
+      "name": "fix-this-page",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Embeddable feedback overlay that lets people comment on and edit elements of a website and exports the requested changes as a prompt for AI coding agents.",
+      "url": "https://github.com/Leonard-IT/fix-this-page"
+    },
+    {
+      "id": "honeyvid",
+      "name": "HoneyVid",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "Puts a person, pet or character from one photo into a trending video, or generates videos and images with Kling, Veo and Seedance.",
+      "url": "https://honeyvid.ai/"
+    },
+    {
+      "id": "hypercritica",
+      "name": "Hypercritica",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Whole-manuscript developmental editing with an editorial letter, comments, and tracked changes.",
+      "url": "https://hypercritica.com/"
+    },
+    {
+      "id": "hyperframes-studio",
+      "name": "HyperFrames Studio",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "HeyGen's AI video editor that edits uploaded clips from text instructions in the browser or desktop app, adding captions, transcript-based cuts, titles and motion graphics.",
+      "url": "https://hyperframes.studio/"
+    },
+    {
+      "id": "ideamade",
+      "name": "IdeaMade",
+      "category": "Coding",
+      "pricing": "Unknown",
+      "description": "Turns natural-language requirements into editable product blueprints to build, preview, revise, and publish web apps.",
+      "url": "https://ideamade.ai/"
+    },
+    {
+      "id": "ielts-writing-practice",
+      "name": "IELTS Writing Practice",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Free IELTS question bank and timed practice, with paid AI scores and writing feedback.",
+      "url": "https://ieltswritingpractice.app/"
+    },
+    {
+      "id": "imagera",
+      "name": "Imagera",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "Multi-model AI studio for creating and editing images, video, voice, and music with consistent character IDs.",
+      "url": "https://imagera.ai/"
+    },
+    {
+      "id": "innercanvas",
+      "name": "InnerCanvas",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Multilingual web app that turns guided drawing prompts such as House-Tree-Person into AI self-reflection reports.",
+      "url": "https://innercanvas.app/"
+    },
+    {
+      "id": "isgenai",
+      "name": "isGenAI",
+      "category": "Education",
+      "pricing": "Free",
+      "description": "Free checker that reports recorded evidence of AI use in images, text and code, such as C2PA Content Credentials, IPTC AI labels and saved generator prompts, with a keyless REST API and MCP server.",
+      "url": "https://isgenai.com/"
+    },
+    {
+      "id": "jobemerge",
+      "name": "JobEmerge",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "An AI career copilot with a job-fit test, a 19-language resume translator and a simple Markdown resume editor.",
+      "url": "https://www.jobemerge.work/"
+    },
+    {
+      "id": "karaoke-captions",
+      "name": "Karaoke Captions",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Generates editable word-by-word video captions in the browser using local speech recognition with MP4 and SRT export.",
+      "url": "https://karaokecaptions.com/"
+    },
+    {
+      "id": "kid-story",
+      "name": "Kid Story",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "AI children's picture book generator that turns toy photos into consistent character illustrations with PDF export.",
+      "url": "https://aikidstory.app/"
+    },
+    {
+      "id": "kissable",
+      "name": "Kissable",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI companion with persistent memory, photo and video generation, community scenarios, and emotional voice.",
+      "url": "https://kissable.app/"
+    },
+    {
+      "id": "klaruvo",
+      "name": "Klaruvo",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Desktop AI image editor for object and watermark removal that runs fully offline, with cutout, upscaling and batch processing.",
+      "url": "https://www.powersoftware.app/en-US/product/detail/klaruvo"
+    },
+    {
+      "id": "kunavo",
+      "name": "Kunavo",
+      "category": "Chatbot",
+      "pricing": "Paid",
+      "description": "AI API gateway with shared-balance key groups, monthly key limits and per-key usage reporting.",
+      "url": "https://kunavo.com"
+    },
+    {
+      "id": "launch-automation-redesign",
+      "name": "Launch Automation Redesign",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Provides one free homepage redesign preview every 30 days with two free revisions and an SEO report on sampled public pages; finished working websites are available as a paid service.",
+      "url": "https://launchautomation.ai/redesign"
+    },
+    {
+      "id": "lazysiren",
+      "name": "LazySiren",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "AI-operated environment across browser, Android, and Windows that runs 50+ built-in apps and builds new apps on demand.",
+      "url": "https://lazysiren.com/landing"
+    },
+    {
+      "id": "libreai",
+      "name": "LibreAI",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "A directory of open-source AI projects organized into categories, with README-derived installation guides.",
+      "url": "https://libreaihub.vercel.app"
+    },
+    {
+      "id": "magic-hour",
+      "name": "Magic Hour",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI video creation and editing with text-to-video, image-to-video, face swap, lip sync, and animation tools.",
+      "url": "https://magichour.ai/"
+    },
+    {
+      "id": "makeimg",
+      "name": "MakeImg",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI photo generator that turns text prompts or photos into new images using models such as Nano Banana 2.1, GPT Image 2.5, and FLUX.2 Pro.",
+      "url": "https://makeimg.ai/"
+    },
+    {
+      "id": "mangatranslate",
+      "name": "MangaTranslate",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Web and API platform that translates text in manga and comic images using OCR, automated typesetting, and an editor.",
+      "url": "https://www.mangatranslate.com/"
+    },
+    {
+      "id": "md2",
+      "name": "md²",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source desktop workspace for managing Codex and Claude Code tasks through local Markdown cards, isolated Git worktrees, multi-account switching, usage statistics, and editable diagrams for round-tripping between code and visual models.",
+      "url": "https://github.com/jan-bogaerts/md2"
+    },
+    {
+      "id": "meetini",
+      "name": "Meetini",
+      "category": "Automation",
+      "pricing": "Paid",
+      "description": "Mac meeting and interview assistant with local live transcription, meeting notes, and cloud AI answer suggestions.",
+      "url": "https://meetini.net/"
+    },
+    {
+      "id": "modelrush",
+      "name": "ModelRush",
+      "category": "Chatbot",
+      "pricing": "Paid",
+      "description": "Unified OpenAI-compatible API gateway and browser playground for text, image, video, and voice models.",
+      "url": "https://modelrush.ai/"
+    },
+    {
+      "id": "neverapply",
+      "name": "NeverApply",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI job-search agent that matches roles, tailors resumes, and submits approved applications with an MCP server.",
+      "url": "https://neverapply.co/"
+    },
+    {
+      "id": "newly",
+      "name": "Newly",
+      "category": "Coding",
+      "pricing": "Paid",
+      "description": "AI mobile app builder that generates React Native iOS and Android apps with cloud previews and source export.",
+      "url": "https://newly.app/"
+    },
+    {
+      "id": "nujan",
+      "name": "Nujan",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Dual-pane scientific paper reader with Socratic AI coaching, formula breakdowns, and multi-paper literature synthesis.",
+      "url": "https://nujan.app/"
+    },
+    {
+      "id": "objekto",
+      "name": "objekto.io",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Designs multi-part, 3D-printable objects from text, photos, or sketches with printability checks and assembly guides.",
+      "url": "https://objekto.io/en"
+    },
+    {
+      "id": "oh-my-hermes",
+      "name": "Oh My Hermes",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source workflow harness and plugin for Hermes Agent with specialist skills, project memory, and model routing.",
+      "url": "https://github.com/rlaope/oh-my-hermes"
+    },
+    {
+      "id": "onemira-c1",
+      "name": "OneMira C1",
+      "category": "Automation",
+      "pricing": "Paid",
+      "description": "Standalone AI voice recorder for meetings and calls with local AI summaries, speaker identification, and an MCP server.",
+      "url": "https://onemira.com/products/c1"
+    },
+    {
+      "id": "orbi",
+      "name": "Orbi",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source GitHub coding agent that turns issues labeled ai-ready into independently reviewed, CI-checked, merged pull requests. Free tier: first 3 merged pull requests free, no credit card required.",
+      "url": "https://orbi.build/"
+    },
+    {
+      "id": "orkas-videostudio",
+      "name": "OrkasVideoStudio",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Open-source local-first CLI and MCP toolkit for composing, inspecting, and rendering video timelines from JSON plans.",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio"
+    },
+    {
+      "id": "otterfill",
+      "name": "OtterFill",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "AI form filler that turns any form into clear questions, prefills answers from your documents, and cross-checks answers across your other forms.",
+      "url": "https://otterfill.com/"
+    },
+    {
+      "id": "pawmambo",
+      "name": "PawMambo",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "Turns a dog photo and dance-reference video into a short AI dance clip. New accounts get a one-time trial of 20 credits; further use requires paid credits.",
+      "url": "https://pawmambo.com/"
+    },
+    {
+      "id": "photta",
+      "name": "Photta",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI product photography studio and embedded e-commerce virtual try-on widget that turns single garment, jewelry, or eyewear photos into on-model lookbooks, 3D ghost mannequins, and live customer try-on experiences.",
+      "url": "https://www.photta.app/"
+    },
+    {
+      "id": "pipp",
+      "name": "Pipp",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "Shared inbox for small support teams, with built-in Pipp AI and an MCP server so your own agent can work in it.",
+      "url": "https://pipp.so/"
+    },
+    {
+      "id": "pixgt",
+      "name": "PixGT",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "E-commerce image generator with product scenes, clothing try-on, and model swapping.",
+      "url": "https://www.pixgt.cn/"
+    },
+    {
+      "id": "pixwit",
+      "name": "Pixwit",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "All-in-one AI creative platform for generating images, videos, and music from text or image prompts.",
+      "url": "https://pixwit.ai/"
+    },
+    {
+      "id": "plainer",
+      "name": "Plainer",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Workspace for notes and files with a planner view, timeboxing and an AI assistant whose changes you can undo.",
+      "url": "https://plainer.app/"
+    },
+    {
+      "id": "ponder",
+      "name": "Ponder",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Zero-dependency cognitive verification CLI and agent skill that enforces an 8-stage deliberation protocol and a mathematical convergence gate for code reviews.",
+      "url": "https://github.com/Quinnod345/ponder"
+    },
+    {
+      "id": "rankedaitool",
+      "name": "RankedAITool",
+      "category": "Chatbot",
+      "pricing": "Free",
+      "description": "Compares AI tools by starting price and reports hands-on tests of free tiers.",
+      "url": "https://rankedaitool.com/"
+    },
+    {
+      "id": "revenue-scout",
+      "name": "Revenue Scout",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Social media lead discovery tool that finds buying-intent posts across seven platforms and drafts replies for review.",
+      "url": "https://revenuescout.ai/"
+    },
+    {
+      "id": "richer-visions",
+      "name": "Richer Visions",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Explains uploaded PDFs and document photos in plain English, highlighting key terms, deadlines, and next steps.",
+      "url": "https://richervisions.com/"
+    },
+    {
+      "id": "roomlab-app",
+      "name": "RoomLab.app",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI interior design and property tool for virtual staging, restyling, decluttering, renders, and walkthrough videos.",
+      "url": "https://roomlab.app/"
+    },
+    {
+      "id": "roommaker-ai",
+      "name": "RoomMaker AI",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI room designer that redesigns a room from a photo, previews renovation changes, stages furniture, and drafts floor plan concepts.",
+      "url": "https://roommakerai.org/"
+    },
+    {
+      "id": "scalekit",
+      "name": "Scalekit",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "MCP gateway and integration platform connecting AI agents to 600+ apps with per-user OAuth and scoped tool calls.",
+      "url": "https://www.scalekit.com/"
+    },
+    {
+      "id": "seedance-now",
+      "name": "Seedance Now",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Independent browser-based studio for text-to-video and image-to-video with models such as Seedance 2.5, Kling 4.0, and Wan 3.0.",
+      "url": "https://seedancenow.com/"
+    },
+    {
+      "id": "seedream-5-5",
+      "name": "Seedream 5.5",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Web AI image generator and editor that works from text prompts or reference photos.",
+      "url": "https://seedream5-5.net/"
+    },
+    {
+      "id": "shortshort",
+      "name": "shortshort",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Turns one long video (talk, podcast, course) into vertical 9:16 shorts with word-by-word captions.",
+      "url": "https://www.shortshort.io/"
+    },
+    {
+      "id": "slashspace",
+      "name": "Slashspace",
+      "category": "Chatbot",
+      "pricing": "Paid",
+      "description": "Local-first desktop AI canvas for research with branching chats, source context and side-by-side model comparison.",
+      "url": "https://www.slashspace.ai/"
+    },
+    {
+      "id": "socialecho",
+      "name": "SocialEcho",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI social media workspace for multi-platform publishing, comment and DM automation, social listening, and analytics.",
+      "url": "https://www.socialecho.cn/"
+    },
+    {
+      "id": "solopup-memory",
+      "name": "SoloPup Memory",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "Open-source text-memory plugin for DeepSeek Harness with source references, project scopes, and revision history.",
+      "url": "https://github.com/OakcoderX/solopup-memory"
+    },
+    {
+      "id": "spritecanvas",
+      "name": "SpriteCanvas",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI sprite animation generator that turns a text prompt or character image into 2D game animations and exports transparent PNG sprite sheets with a JSON atlas.",
+      "url": "https://spritecanvas.com/"
+    },
+    {
+      "id": "studyarena",
+      "name": "StudyArena",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Lets students compare three AI answers, vote, and reveal the models for free.",
+      "url": "https://studyarena.com"
+    },
+    {
+      "id": "stunna",
+      "name": "Stunna",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "AI photo editor for iPhone and Android offering camera-inspired film and flash looks, lighting fixes, and pose guides.",
+      "url": "https://stunna-app.com/"
+    },
+    {
+      "id": "system-one-api",
+      "name": "System One API",
+      "category": "Automation",
+      "pricing": "Unknown",
+      "description": "Decision API and open-source TypeScript SDK returning structured choices, scores, and probabilities for AI agents.",
+      "url": "https://system-one.dev/en/api"
+    },
+    {
+      "id": "threenative-studio",
+      "name": "ThreeNative Studio",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export.",
+      "url": "https://threenative.com/studio/"
+    },
+    {
+      "id": "transcribe-video-to-the-text",
+      "name": "Transcribe Video: To The Text",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "iPhone app that transcribes video and audio files, YouTube links, and live voice into text with speaker labels, summaries, and TXT/DOCX export.",
+      "url": "https://video2text.ttt.so/"
+    },
+    {
+      "id": "trusthawk",
+      "name": "TrustHawk",
+      "category": "Education",
+      "pricing": "Free",
+      "description": "Free trust ratings for AI companies, scored on safety, transparency, security and privacy from what each company publishes, with a source link behind every score.",
+      "url": "https://trusthawk.ai/"
+    },
+    {
+      "id": "unsora",
+      "name": "Unsora",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source app, API and MCP server that generates images, video, voiceovers, music and clips and schedules them to social accounts.",
+      "url": "https://tryunsora.com/"
+    },
+    {
+      "id": "videotext",
+      "name": "VideoText",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Subtitle and transcript tools: Make Client Ready format compliance checks, subtitle fixing, video-to-SRT/VTT, translation, video compression and voice recording.",
+      "url": "https://videotext.io"
+    },
+    {
+      "id": "vidney",
+      "name": "Vidney",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser workspace for generating AI videos and images from text or reference images across multiple models.",
+      "url": "https://vidney.ai/"
+    },
+    {
+      "id": "vocal-separator",
+      "name": "Vocal Separator",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Separates vocals and instruments into WAV stems, with loops, tempo and pitch controls for music practice.",
+      "url": "https://vocalseparator.com/"
+    },
+    {
+      "id": "voqusa",
+      "name": "Voqusa",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Web tool that turns Instagram, TikTok and YouTube videos into text transcripts; requires a free signup with 5 free credits.",
+      "url": "https://www.voqusa.com/en/free/instagram-transcript"
+    },
+    {
+      "id": "voxelyo",
+      "name": "voxelyo",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "AI photo enhancer for Airbnb, Vrbo, and real estate listings with sky replacement and twilight conversion.",
+      "url": "https://voxelyo.com/"
+    },
+    {
+      "id": "voxsail",
+      "name": "VoxSail",
+      "category": "Other",
+      "pricing": "Paid",
+      "description": "Browser workspace for translating video and audio, editing subtitles, AI dubbing, and exporting localized media.",
+      "url": "https://voxsail.com/en/"
+    },
+    {
+      "id": "watch-youtube-highlights",
+      "name": "Watch YouTube Highlights",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Browser extension that selects and plays key passages from captioned YouTube videos with summaries and follow-up Q&A.",
+      "url": "https://funcove.dev/watchhighlights/"
+    },
+    {
+      "id": "whiteboard-ai-tutor",
+      "name": "Whiteboard AI Tutor",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source animated whiteboard lesson playback and a maintainer-published model benchmark; new lessons require user-provided API keys.",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor"
+    },
+    {
+      "id": "yylo",
+      "name": "YYLO",
+      "category": "Other",
+      "pricing": "Unknown",
+      "description": "Open-source CLI that orchestrates AI coding agents with Kanban task boards, Git worktree workflows, and merge automation.",
+      "url": "https://github.com/yylo-dev/yylo"
+    },
+    {
+      "id": "computefirst",
+      "name": "ComputeFirst",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "Free hosted MCP server of versioned, deterministic tools for AI agents, such as identifier validation, date math, CSV/JSON transforms, unit conversion and statistics; no API key or sign-up.",
+      "url": "https://computefirst.net/docs"
+    },
+    {
+      "id": "crakseo-search-console-mcp",
+      "name": "CrakSEO Search Console MCP",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Free remote MCP access for AI assistants to query owned-site Google Search Console and Bing Webmaster data; authentication required.",
+      "url": "https://docs.crakseo.com/mcp-servers/search-console"
+    },
+    {
+      "id": "scientific-figure",
+      "name": "Scientific Figure",
+      "category": "Chatbot",
+      "pricing": "Unknown",
+      "description": "Draws scientific illustrations, graphical abstracts, data plots, and conference posters from a text prompt, sketch, or paper PDF, with SVG and PPTX export at journal column widths.",
+      "url": "https://scientificfigure.com/"
+    },
+    {
+      "id": "uberllm",
+      "name": "MartLLM",
+      "category": "Chatbot",
+      "pricing": "Paid",
+      "description": "Prepaid API with OpenAI- and Anthropic-compatible endpoints on one key for GPT, Claude, Gemini, DeepSeek and other text models plus image, video, music and speech models, each request billed at what its provider charged.",
+      "url": "https://martllm.com/"
+    },
+    {
+      "id": "vaneform",
+      "name": "Vaneform",
+      "category": "Other",
+      "pricing": "Free",
+      "description": "Free website traffic checker with monthly visits, trends, sources, growth leaderboards, and a hosted MCP for AI assistants.",
+      "url": "https://vaneform.com/"
+    },
+    {
+      "id": "lantern-works-gpu-prices",
+      "name": "Lantern Works GPU Prices",
+      "category": "Automation",
+      "pricing": "Free",
+      "description": "Free MCP server and public API for comparing cloud GPU rental prices across tracked providers, cheapest first, with vendor source pages, check times, recent price changes and GPU job cost estimates; no API key.",
+      "url": "https://thelanternworks.com/"
     }
   ]
 }
